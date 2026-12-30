@@ -1,0 +1,81 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="vov-giao-thong-tp-hcm" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov-giao-thong-tp-hcm.webp" radio="true" group-title="Giao thông",VOV Giao thông TP.HCM | FM 91.0 MHz
+https://play.vovgiaothong.vn/live/gthcm3/playlist.m3u8
+#EXTINF:-1 tvg-id="vov-giao-thong-ha-noi" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov-giao-thong-ha-noi.webp" radio="true" group-title="Giao thông",VOV Giao thông Hà Nội | FM 91.0 MHz
+https://play.vovgiaothong.vn/live/gthn3/playlist.m3u8
+#EXTINF:-1 tvg-id="vov-giao-thong-mekong" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov-giao-thong-mekong.webp" radio="true" group-title="Giao thông",VOV Giao thông Mê Kông | FM 90.0 MHz
+https://play.vovgiaothong.vn/live/mekong3/playlist.m3u8
+#EXTINF:-1 tvg-id="vov-giao-thong-duyen-hai" tvg-logo="https://sf.ex-cdn.com/vovgiaothong.vn/v0.1.41/templates/themes/images/logovovgt2024.png" radio="true" group-title="Giao thông",VOV Giao thông Duyên Hải | FM 91.0 MHz
+https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8
+#EXTINF:-1 tvg-id="vov1" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov1.webp" radio="true" group-title="VOV",VOV1 · Thời sự | FM 94.0 MHz
+https://audio-lss.vov.vn/live/vov1.m3u8
+#EXTINF:-1 tvg-id="vov2" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov2.webp" radio="true" group-title="VOV",VOV2 · Văn hóa và đời sống | FM 96.5 MHz
+https://audio-lss.vov.vn/live/vov2.m3u8
+#EXTINF:-1 tvg-id="vov3" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov3.webp" radio="true" group-title="VOV",VOV3 · Văn nghệ | FM 102.7 MHz
+https://audio-lss.vov.vn/live/vov3.m3u8
+#EXTINF:-1 tvg-id="vov5" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5.webp" radio="true" group-title="VOV",VOV5 · Đối ngoại | FM 105.7 MHz
+https://audio-lss.vov.vn/live/vov5.m3u8
+#EXTINF:-1 tvg-id="vov5-english" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5-english.webp" radio="true" group-title="VOV",VOV5 · English 24/7 | FM 104.0 MHz
+https://audio-lss.vov.vn/live/vov24_7.m3u8
+#EXTINF:-1 tvg-id="vov4-tp-hcm" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov4-tp-hcm.webp" radio="true" group-title="VOV",VOV4 TP.HCM
+https://d1sv136f1kz3dm.cloudfront.net/live/VOV4HCM_LTSX.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vov4-dong-bang-song-cuu-long" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov4-dong-bang-song-cuu-long.webp" radio="true" group-title="VOV",VOV4 Đồng bằng sông Cửu Long
+https://d1sv136f1kz3dm.cloudfront.net/live/VOV4DBSCL_LTSX.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vov4-mien-trung" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov4-mien-trung.webp" radio="true" group-title="VOV",VOV4 Miền Trung
+https://d1sv136f1kz3dm.cloudfront.net/live/VOV4MT_LTSX.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vov4-tay-nguyen" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov4-tay-nguyen.webp" radio="true" group-title="VOV",VOV4 Tây Nguyên
+https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vov4-tay-bac-dong-bac" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov4-tay-bac-dong-bac.webp" radio="true" group-title="VOV",VOV4 Tây Bắc và Đông Bắc
+https://d1sv136f1kz3dm.cloudfront.net/live/VOV4TB_LTSX.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vov-sonata-fm89" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov-sonata-fm89.webp" radio="true" group-title="VOV",VOV Sonata | FM 89.0 MHz
+https://audio-lss.vov.vn/live/sonata.m3u8
+#EXTINF:-1 tvg-id="vov5-thai-lao-khmer" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5.webp" radio="true" group-title="VOV",VOV5 · Thái / Lào / Khmer
+https://str.vov.gov.vn/vovlive/vov5.ThaiLaotianKhmer.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vov5-spanish-german-french" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5.webp" radio="true" group-title="VOV",VOV5 · Tây Ban Nha / Đức / Pháp
+https://str.vov.gov.vn/vovlive/vov5.SpanishGermanFrench.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vov5-russian-chinese" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5.webp" radio="true" group-title="VOV",VOV5 · Nga / Trung
+https://str.vov.gov.vn/vovlive/vov5.RussianChinese.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vov5-japanese-indonesian" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5.webp" radio="true" group-title="VOV",VOV5 · Nhật / Indonesia
+https://str.vov.gov.vn/vovlive/vov5.JapaneseIndonesia.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="vov5-tieng-viet" tvg-logo="https://media.vovmedia.vn/storage/radio/artwork/vov5-tieng-viet.webp" radio="true" group-title="VOV",VOV5 · Tiếng Việt
+https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="voh.fm999mhz" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/1-094355.png" radio="true" group-title="VOH",VOH · Âm nhạc và giải trí | FM 99.9 MHz
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05OS45LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.zVLoKcCW3tFLySpEQHcYh11PHIxk2ZE1pj5P-GFIm1I-/htvc/VOH-FM99.9.adm.tms/playlist.m3u8
+#EXTINF:-1 tvg-id="voh.fm956mhz" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/2-094355.png" radio="true" group-title="VOH",VOH · Giao thông đô thị | FM 95.6 MHz
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05NS42LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.isr2nlUkXOPGSxT-KT8FcZQFCcXn58RZrCyqoB3zDGg-/htvc/VOH-FM95.6.adm.tms/playlist.m3u8
+#EXTINF:-1 tvg-id="voh.fm925mhz" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/92-5-3-104929.png" radio="true" group-title="VOH",VOH-M · Văn hóa Mê Kông | FM 92.0 / 92.5 MHz
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05Mi41LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.u5XcdU9KljAz3HgehDbCBbNEvSzWNAQTEKkU-DwH2K8-/htvc/VOH-FM92.5.adm.tms/playlist.m3u8
+#EXTINF:-1 tvg-id="voh.fm877mhz" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/3-094355.png" radio="true" group-title="VOH",VOH · Kinh tế và thị trường | FM 87.7 MHz
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk04Ny43LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.uqGbd46T32wvTu5qrL2cOng9Vsf7ZHbSTE10PHpP2bE-/htvc/VOH-FM87.7.adm.tms/playlist.m3u8
+#EXTINF:-1 tvg-id="voh.am610khz" tvg-logo="https://image.voh.com.vn/voh/image/2025/11/17/4-094355.png" radio="true" group-title="VOH",VOH · Thời sự và cải lương | AM 610 kHz
+https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtQU02MTAuYWRtLnRtcy8iLCJleHAiOjE5MjQ5MjUyMjh9.dAa1es3LlAVnvQ-oLGNBqfEI0yz7fPrjEML_rJAklMQ-/htvc/VOH-AM610.adm.tms/playlist.m3u8
+#EXTINF:-1 tvg-id="da-nang-985" radio="true" group-title="Địa phương",Đài Đà Nẵng | FM 98.5 MHz
+https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/playlist.m3u8
+#EXTINF:-1 tvg-id="dak-lak" radio="true" group-title="Địa phương",Đắk Lắk
+https://cdn.drt.vn/live/285054c4567dea54b3fb14bfd60d61230b5/chunklist.m3u8
+#EXTINF:-1 tvg-id="nghe-an-996" radio="true" group-title="Địa phương",Đài Nghệ An | FM 99.6 MHz
+https://live.mediatech.vn/live/285bfb777e354ec43038aa68950adbac3a4/chunklist.m3u8
+#EXTINF:-1 tvg-id="hai-phong-1022" radio="true" group-title="Địa phương",Đài Hải Phòng | FM 102.2 MHz
+https://live.mediatech.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8
+#EXTINF:-1 tvg-id="hai-phong-937" radio="true" group-title="Địa phương",Đài Hải Phòng | FM 93.7 MHz
+https://live.mediatech.vn/live/2853ef29ebf29c64155acb32d102dd69a4a/playlist.m3u8
+#EXTINF:-1 tvg-id="quang-ninh-1" radio="true" group-title="Địa phương",Đài Quảng Ninh 1 | FM 97.8 MHz
+https://live.baoquangninh.vn/qtvlive/qnr1.m3u8
+#EXTINF:-1 tvg-id="quang-ninh-2" radio="true" group-title="Địa phương",Đài Quảng Ninh 2 | FM 94.7 MHz
+https://live.baoquangninh.vn/qtvlive/qnr2.m3u8
+#EXTINF:-1 tvg-id="son-la" radio="true" group-title="Địa phương",Đài Sơn La | FM 96.0 MHz
+https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
+#EXTINF:-1 tvg-id="thai-nguyen" radio="true" group-title="Địa phương",Đài Thái Nguyên | FM 106.5 MHz
+https://radio.thainguyentv.vn/hls/livestream.m3u8
+#EXTINF:-1 tvg-id="hung-yen" radio="true" group-title="Địa phương",Đài Hưng Yên | FM 92.7 MHz
+https://live.mediatech.vn/live/285b6e443bc30734725a940da8b0629655b/playlist.m3u8
+#EXTINF:-1 tvg-id="ninh-binh" radio="true" group-title="Địa phương",Đài Ninh Bình | FM 98.1 MHz
+https://live.mediatech.vn/live/285391a08f01f83458793b293c5e9517265/playlist.m3u8
+#EXTINF:-1 tvg-id="local.ha-noi-960" tvg-logo="https://image.voh.com.vn/voh/image/2023/12/28/logo-ha-noi-tv-app-143442.jpg" radio="true" group-title="Địa phương",Đài Hà Nội | FM 96.0 MHz
+https://cloudcdnfm90.tek4tv.vn/HANOI96/stream.m3u8
+#EXTINF:-1 tvg-id="local.vinh-long-902" tvg-logo="https://image.voh.com.vn/voh/image/2023/12/27/logo-dai-vinh-long-app-01-01-104729.jpg" radio="true" group-title="Địa phương",Đài Vĩnh Long | FM 90.2 MHz
+https://radiovietnamonline.com/api/v3/radios/phatthanh/radio-vinhlong.m3u8
+#EXTINF:-1 tvg-id="local.dong-thap-984" tvg-logo="https://image.voh.com.vn/voh/image/2023/12/27/logo-dai-dong-thap-app-102538.jpg" radio="true" group-title="Địa phương",Đài Đồng Tháp | FM 98.4 MHz
+https://64d0d74b76158.streamlock.net:443/THDTR/thdtradio/playlist.m3u8
+#EXTINF:-1 tvg-id="local.hue-930" tvg-logo="https://image.voh.com.vn/voh/image/2023/12/26/logo-thua-thien-hue-tv-app-172139.jpg" radio="true" group-title="Địa phương",Đài Huế | FM 93.0 MHz
+https://live.trt.com.vn/Radio-online/playlist.m3u8
